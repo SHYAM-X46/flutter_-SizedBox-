@@ -20,6 +20,13 @@ class _HomePageScreenState extends State<HomePageScreen> {
         SizedBox( 
   height: 20, 
 ),
+Row(children: [
+  Expanded(
+    child: Container(color: Colors.red,height: 50,),
+    ),
+Expanded(child: Container(color: Colors.blue,height: 50,))
+
+],),
  
 SizedBox( 
   width: 100, 
@@ -28,7 +35,7 @@ SizedBox(
     onPressed: () {}, 
     child: Text('Button'), 
   ), 
-) 
+)
         ],
       ),
     );
